@@ -397,11 +397,13 @@ Estas pruebas confirmaron conectividad con:
 - El host interno de la sede HQ
 
 --------------------------------------------------
+<img width="1156" height="602" alt="image" src="https://github.com/user-attachments/assets/039a58cf-ca5b-4be6-b200-43e96e4cc64b" />
 
 ### 4. Verificación mediante trace-route entre redes LAN
 
 ```cmd
 tracert 10.1.1.254
+
 ```
 
 Este comando se utilizó para cumplir el requerimiento del profesor de **probar conectividad entre redes LAN mediante trace-route**, demostrando que el tráfico viaja correctamente por el túnel VPN hasta la red interna.
